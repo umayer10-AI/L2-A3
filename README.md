@@ -82,11 +82,7 @@ Finds tech events with at least one available seat starting on or after **1 Febr
 
 **Output columns:** `event_id`, `title`, `available_seats`, `price`.
 
-The required fixed cutoff condition is:
 
-```sql
-AND date >= TIMESTAMPTZ '2027-02-01 09:00:00+06'
-```
 
 ### Query 4 — Ticket Sales and Revenue
 
